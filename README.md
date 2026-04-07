@@ -414,6 +414,6 @@ MIT
 ## Author
 
 [Slawa Kister](https://github.com/slawa-kister) — Senior Consultant & AI Systems Architect
-at [Gredis Consulting](https://gredis.consulting)
+at [gredis OS](https://gredis.consulting)
 
 Built with [Claude Code](https://claude.ai/claude-code) by Anthropic.
