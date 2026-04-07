@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+venv/
+.venv/
+env/
+.env/
+pip-wheel-metadata/
+
+# Node / JavaScript
+node_modules/
+.npm
+*.log
+
+# Environment / secrets
+.env
+.env.*
+*.env
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+*.pfx
+*.credentials.json
+*token*.json
+*-token.json
+*-credentials.json
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V4
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+*.iml
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Quarantine (local runtime state — never commit)
+/quarantine/
+/tmp/
+*.quarantine.json
+
+# Injection patterns (keep internal patterns out of the public repo)
+injection-patterns-production.json
+injection-patterns-private.json
