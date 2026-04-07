@@ -72,3 +72,4 @@ htmlcov/
 # Injection patterns (keep internal patterns out of the public repo)
 injection-patterns-production.json
 injection-patterns-private.json
+__pycache__/
